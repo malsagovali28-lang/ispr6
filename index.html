@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <script>
+const mainMenu = ["Пицца", "Паста"];
+const seasonalMenu = ["Салат с инжиром", "Тыквенный суп"];
+
+const fullMenu = ["Вода", ...mainMenu, ...seasonalMenu, "Чай"];
+const menuCopy = [...fullMenu];
+
+console.log(fullMenu); 
+
+const baseProfile = { name: "Иван", city: "Москва", status: "VIP" };
+const updatedProfile = {
+    ...baseProfile,
+    city: "Санкт-Петербург",
+    phone: "+7 (999) 000-00-00"
+};
+
+console.log(updatedProfile);
+
+
+    </script>
+
+</body>
+</html>
